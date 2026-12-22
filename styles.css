@@ -1,0 +1,112 @@
+:root {
+  color-scheme: light;
+  font-family: "Open Sans", "Segoe UI", Arial, sans-serif;
+  color: #111;
+  background: #10568c;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; padding: 10px 2px 4px; }
+
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+
+.portal {
+  min-height: calc(100svh - 14px);
+  overflow: hidden;
+  border: 1px solid #38769f;
+  border-top: 10px solid #ffda44;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  height: 61px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  background: #10568c;
+}
+
+.brand { display: inline-flex; align-items: center; }
+.brand img { display: block; width: 100px; height: auto; }
+
+.campus {
+  flex: 1;
+  min-height: calc(100svh - 86px);
+  padding: 30px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  background: url("bg_1.jpg") center center / cover no-repeat;
+}
+
+.login-card {
+  width: 368px;
+  max-width: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.card-brand {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.card-brand img { display: block; width: 100px; height: auto; }
+.card-content { padding: 18px 44px 0; background: #fcfcfc; text-align: center; }
+h1 { margin: 0 0 18px; font-size: 24px; line-height: 1.35; font-weight: 400; }
+
+.sign-in {
+  text-decoration: none;
+  width: 100%;
+  min-height: 47px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  border: 0;
+  border-radius: 3px;
+  background: #f44325;
+  color: #fff;
+  cursor: pointer;
+  font-size: 10px;
+  line-height: 1.5;
+  font-weight: 600;
+  text-transform: uppercase;
+  transition: background 160ms ease;
+}
+
+.sign-in svg { width: 15px; height: 15px; flex-shrink: 0; }
+.sign-in:hover { background: #da351b; }
+.help { margin: 19px -20px 0; color: #818b98; font-size: 13px; line-height: 20px; }
+.text-button { padding: 0; border: 0; background: transparent; color: #ff4254; cursor: pointer; font-size: inherit; }
+.text-button:hover { text-decoration: underline; }
+
+.card-footer { padding: 21px 8px 18px; background: #fcfcfc; border-bottom: 1px solid #eee; text-align: center; }
+.card-footer p { margin: 0; color: #818b98; font-size: 12px; line-height: 20px; }
+.card-bottom { height: 30px; }
+
+:focus-visible { outline: 3px solid #0876c0; outline-offset: 4px; }
+.notice { max-width: min(420px, calc(100% - 32px)); padding: 28px; border: 0; border-radius: 8px; box-shadow: 0 12px 50px #0003; }
+.notice::backdrop { background: #00213d80; }
+.notice h2 { margin: 0 0 12px; font-size: 21px; font-weight: 500; }
+.notice p { line-height: 1.6; color: #526170; }
+.close-button { padding: 9px 18px; border: 0; border-radius: 4px; background: #10568c; color: #fff; cursor: pointer; }
+
+@media (max-width: 600px) {
+  .site-header { padding: 0 20px; }
+  .campus { padding: 30px 18px; justify-content: center; background-position: 40% center; }
+  .login-card { width: 368px; }
+  .card-content { padding-right: 28px; padding-left: 28px; }
+  .card-footer p { font-size: 11px; }
+}

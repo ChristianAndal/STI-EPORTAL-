@@ -1,0 +1,69 @@
+:root { font-family: "Segoe UI", Arial, sans-serif; color: #1b1b1b; color-scheme: light; background: #f4f3f7; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100svh; display: flex; align-items: center; justify-content: center; overflow-x: hidden; background: radial-gradient(ellipse at 15% 15%, #eaf2f7 0, transparent 48%), radial-gradient(ellipse at 85% 90%, #fdf8f5 0, transparent 50%), linear-gradient(120deg, #eae9f2, #f5f3f7 65%, #eeedf5); }
+button, input { font: inherit; }
+a { color: #0067b8; text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { cursor: pointer; }
+.background-shape { position: fixed; pointer-events: none; border: 1px solid #ffffffb3; border-radius: 45% 8% 35% 10%; background: linear-gradient(130deg, #e3f5fc66, #ffffff75 60%, #fff8f5aa); }
+.shape-one { width: 820px; height: 740px; top: -450px; right: -150px; transform: rotate(-12deg); box-shadow: -50px 0 0 30px #ffffff26; }
+.shape-two { width: 900px; height: 520px; bottom: -330px; left: 0; transform: rotate(28deg); box-shadow: 0 -2px 4px #fff9; }
+.login-layout { position: relative; z-index: 1; width: 440px; max-width: calc(100% - 40px); margin: 48px 0 72px; }
+.sign-in-card { padding: 44px 44px 48px; background: #fff; box-shadow: 0 2px 7px #0003; min-height: 338px; }
+.microsoft-brand { display: flex; align-items: center; gap: 6px; font-size: 20px; line-height: 24px; font-weight: 600; color: #737373; letter-spacing: -.7px; }
+.microsoft-symbol { display: grid; grid-template-columns: repeat(2, 11px); grid-template-rows: repeat(2, 11px); gap: 1px; }
+.microsoft-symbol i:nth-child(1) { background: #f25022; }
+.microsoft-symbol i:nth-child(2) { background: #7fba00; }
+.microsoft-symbol i:nth-child(3) { background: #00a4ef; }
+.microsoft-symbol i:nth-child(4) { background: #ffb900; }
+h1 { margin: 16px 0 10px; font-size: 24px; font-weight: 600; line-height: 28px; }
+input { display: block; width: 100%; padding: 10px 0 7px; border: 0; border-bottom: 1px solid #666; border-radius: 0; background: transparent; font-size: 15px; outline-offset: 3px; }
+input:focus { border-bottom: 2px solid #0067b8; padding-bottom: 6px; }
+.account-link, .recovery-link { font-size: 13px; line-height: 20px; }
+.account-link { margin: 16px 0; }
+.recovery-link { margin: 0; }
+.actions { display: flex; justify-content: flex-end; margin-top: 26px; }
+.next-button { min-width: 108px; min-height: 32px; padding: 5px 18px; background: #0067b8; border: 0; color: white; font-size: 15px; }
+.next-button:hover { background: #005da6; }
+.sign-in-options { display: flex; align-items: center; gap: 16px; width: 100%; margin-top: 20px; padding: 12px 44px; border: 0; background: white; box-shadow: 0 2px 7px #0003; text-align: left; font-size: 15px; min-height: 48px; color: #333; }
+.sign-in-options:hover { background: #f6f6f6; text-decoration: none; }
+.sign-in-options svg { width: 28px; height: 24px; flex-shrink: 0; }
+.preview-label { text-align: center; font-size: 12px; line-height: 1.8; color: #59616d; margin: 16px 0 0; }
+.page-footer { position: fixed; bottom: 0; right: 0; display: flex; align-items: center; gap: 24px; padding: 8px 20px; font-size: 12px; z-index: 2; }
+.page-footer a { color: #1b1b1b; }
+.page-footer button { background: transparent; border: 0; font-size: 22px; line-height: 16px; letter-spacing: 2px; }
+:focus-visible { outline: 2px solid #0067b8; outline-offset: 3px; }
+.demo-info { width: 420px; max-width: calc(100% - 32px); border: 0; padding: 28px; box-shadow: 0 5px 35px #0004; }
+.demo-info::backdrop { background: #0005; }
+.demo-info h2 { margin-top: 0; font-size: 22px; }
+.demo-info p { line-height: 1.6; }
+.options-card { background: #fff; box-shadow: 0 2px 7px #0003; padding: 44px 0; }
+.options-header { padding: 0 44px; }
+.options-header h1 { margin: 18px 0 10px; }
+.option-list { display: flex; flex-direction: column; }
+.option-row { width: 100%; display: flex; align-items: center; gap: 20px; min-height: 72px; padding: 14px 32px 14px 44px; border: 0; background: #fff; color: #242424; text-align: left; font-size: 14px; line-height: 20px; }
+.option-row:hover { background: #e6e6e6; }
+.option-row:focus-visible { outline: 2px dashed #333; outline-offset: -2px; background: #e6e6e6; }
+.option-icon { width: 32px; height: 32px; flex-shrink: 0; }
+.option-copy { display: flex; flex: 1; flex-direction: column; }
+.option-copy small { display: block; font-size: 12px; line-height: 17px; }
+.option-help { display: grid; place-items: center; width: 16px; height: 16px; border: 1px solid currentColor; border-radius: 50%; font-size: 12px; flex-shrink: 0; }
+.organization-option { gap: 12px; }
+.organization-icon { display: grid; place-items: center; width: 48px; height: 48px; margin-left: -8px; background: #e6e6e6; border-radius: 50%; flex-shrink: 0; color: #444; }
+.organization-icon svg { width: 30px; height: 34px; }
+.options-actions { display: flex; justify-content: flex-end; padding: 0 44px; margin-top: 24px; }
+.back-button { display: inline-flex; align-items: center; justify-content: center; min-width: 108px; min-height: 32px; padding: 5px 18px; background: #ccc; color: #1b1b1b; font-size: 14px; }
+.back-button:hover { text-decoration: none; background: #b8b8b8; }
+@media (max-width: 600px) {
+  body { background: #fff; align-items: flex-start; }
+  .background-shape { display: none; }
+  .login-layout { max-width: 100%; margin: 24px 0 76px; }
+  .sign-in-card { padding: 24px; box-shadow: none; min-height: auto; }
+  .sign-in-options { width: calc(100% - 48px); margin: 8px 24px 0; padding: 12px 20px; border: 1px solid #aaa; box-shadow: none; }
+  .preview-label { padding: 0 24px; }
+  .page-footer { gap: 18px; flex-wrap: wrap; background: #fff; }
+  .options-card { box-shadow: none; padding: 24px 0; }
+  .options-header, .options-actions { padding: 0 24px; }
+  .option-row { padding-right: 24px; padding-left: 24px; gap: 14px; }
+  .organization-option { gap: 6px; }
+}

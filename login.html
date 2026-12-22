@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign in preview | OneSTI</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="background-shape shape-one" aria-hidden="true"></div>
+  <div class="background-shape shape-two" aria-hidden="true"></div>
+  <main class="login-layout">
+    <section class="sign-in-card" aria-labelledby="sign-in-title">
+      <div class="microsoft-brand" aria-label="Microsoft">
+        <span class="microsoft-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Microsoft</span>
+      </div>
+      <h1 id="sign-in-title">Sign in</h1>
+      <input type="text" aria-label="Email, phone, or Skype (design preview)" placeholder="Email, phone, or Skype" autocomplete="off" spellcheck="false" aria-describedby="preview-label">
+      <p class="account-link">No account? <a href="https://signup.live.com/error.aspx?errcode=1086&amp;uaid=f69956ab5c1e434daf756c0d0cd35e76">Create one!</a></p>
+      <p class="recovery-link"><a href="https://login.microsoftonline.com/common/oauth2/authorize?response_type=code&amp;client_id=905685eb-7a0f-4527-a688-e9147618183b&amp;redirect_uri=https%3a%2f%2fone.sti.edu%2fAuth.aspx&amp;prompt=login">Can’t access your account?</a></p>
+      <div class="actions"><button class="next-button" type="button" popovertarget="demo-info">Next</button></div>
+    </section>
+    <a class="sign-in-options" href="sign-in-options.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M14 13a7 7 0 1 0-5 3l3 3h3v3h4v-5l-5-4Z"/><circle cx="7.5" cy="7.5" r="2"/></svg>
+      <span>Sign-in options</span>
+    </a>
+    <p class="preview-label" id="preview-label">OneSTI design demo · Authentication is not connected.<br><a href="index.html">Back to OneSTI</a></p>
+  </main>
+  <footer class="page-footer">
+    <a href="https://www.microsoft.com/servicesagreement">Terms of use</a>
+    <a href="https://privacy.microsoft.com/privacystatement">Privacy &amp; cookies</a>
+    <button type="button" aria-label="More information" popovertarget="demo-info">···</button>
+  </footer>
+  <div id="demo-info" class="demo-info" popover>
+    <h2>Design preview</h2>
+    <p>This page demonstrates the sign-in layout. It does not send or save your entry. Real sign-in requires connecting the portal to Microsoft’s hosted authentication service.</p>
+    <button class="next-button" type="button" popovertarget="demo-info" popovertargetaction="hide">Close</button>
+  </div>
+</body>
+</html>
